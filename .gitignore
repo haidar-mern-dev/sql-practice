@@ -1,0 +1,51 @@
+# .gitignore for sql-practice
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+secrets/
+credentials/
+*.key
+*.pem
+
+# Language runtimes / deps
+node_modules/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+
+# Build, coverage, logs
+coverage/
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database files & dumps (ignore binary/large DB files)
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.dump
+*.bak
+*.backup
+*.sql.gz
+*.sql.tar.gz
+
+# Misc
+.DS_Store
